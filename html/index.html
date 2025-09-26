@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Cycle</title>
+    <link href="https://fonts.googleapis.com/css?family=Poppins:400,700|Raleway:400,700,800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            padding: 0;
+            color: #333;
+        }
+
+        h1, h2, h3, p {
+            margin: 0;
+            padding: 0;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+            transition: color 0.3s ease;
+        }
+
+        a:hover {
+            color: #f7c17b;
+        }
+
+        /* إعدادات الهيدر */
+        .header_section {
+            background: linear-gradient(-13deg, #ffffff 30%, #274d5a 20%);
+            padding: 15px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+
+        .header_section .logo img {
+            max-height: 50px;
+        }
+
+        .navbar_menu {
+            list-style: none;
+            display: flex;
+            gap: 20px;
+        }
+
+        .navbar_menu li {
+            display: inline;
+        }
+
+        .navbar_menu a {
+            font-size: 18px;
+            color: #e0dcdc;
+            padding: 5px 10px;
+            border-radius: 5px;
+            transition: background 0.3s ease;
+        }
+
+        .navbar_menu a:hover {
+            background: #f7c17b;
+            color: #000;
+        }
+
+        .menu_toggle {
+            display: none;
+            cursor: pointer;
+        }
+
+        /* قسم البانر */
+        .banner_section {
+            text-align: center;
+            padding: 60px 20px;
+            background: #325662;
+            color: #fff;
+        }
+
+        .banner_section h1 {
+            font-size: 48px;
+            margin-bottom: 20px;
+        }
+
+        .banner_section p {
+            font-size: 18px;
+            margin-bottom: 30px;
+        }
+
+        .banner_section .btn {
+            background: #f7c17b;
+            color: #000;
+            padding: 12px 30px;
+            font-size: 18px;
+            border-radius: 5px;
+            transition: background 0.3s ease;
+        }
+
+        .banner_section .btn:hover {
+            background: #fff;
+        }
+
+        /* قسم الدراجات */
+        .cycle_section {
+            background: #f7f7f7;
+            padding: 50px 20px;
+        }
+
+        .cycle_section h1 {
+            text-align: center;
+            font-size: 36px;
+            margin-bottom: 20px;
+            color: #111;
+        }
+
+        .cycle_section p {
+            text-align: center;
+            font-size: 16px;
+            margin-bottom: 40px;
+            color: #555;
+        }
+
+        .cycle_items {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .cycle_item {
+            background: #fff;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            padding: 20px;
+            text-align: center;
+            width: 300px;
+        }
+
+        .cycle_item img {
+            max-width: 100%;
+            border-radius: 10px;
+            margin-bottom: 20px;
+        }
+
+        .cycle_item h2 {
+            font-size: 20px;
+            margin-bottom: 10px;
+        }
+
+        .cycle_item p {
+            font-size: 14px;
+            margin-bottom: 20px;
+        }
+
+        .cycle_item .btn {
+            display: inline-block;
+            background: #325662;
+            color: #fff;
+            padding: 10px 20px;
+            font-size: 16px;
+            border-radius: 5px;
+            transition: background 0.3s ease;
+        }
+
+        .cycle_item .btn:hover {
+            background: #f7c17b;
+        }
+
+        .cycle_item .price {
+            font-size: 18px;
+            margin-top: 10px;
+            color: #333;
+        }
+
+        /* الفوتر */
+        .footer_section {
+            background: #355764;
+            color: #fff;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .footer_section a {
+            color: #f7c17b;
+        }
+
+        .footer_section a:hover {
+            color: #fff;
+        }
+
+        .copyright_section {
+            background: #222;
+            color: #ccc;
+            text-align: center;
+            padding: 10px;
+        }
+
+        /* للتجاوب */
+        @media (max-width: 768px) {
+            .menu_toggle {
+                display: block;
+            }
+
+            .navbar_menu {
+                flex-direction: column;
+                display: none;
+                gap: 10px;
+                text-align: center;
+            }
+
+            .navbar_menu.visible {
+                display: flex;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<!-- الهيدر -->
+<div class="header_section">
+    <a href="index.html" class="logo"><img src="images/logo.png" alt="Logo"></a>
+    <div class="menu_toggle" onclick="toggleMenu()">☰</div>
+    <ul class="navbar_menu" id="navbarMenu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="cycle.html">Our Cycle</a></li>
+        <li><a href="index.html">Contact</a></li>
+    </ul>
+</div>
+
+<!-- قسم البانر -->
+<div class="banner_section">
+    <h1>Discover Our New Cycles</h1>
+    <p>Find the perfect cycle that suits your style and needs.</p>
+    <a href="shop.html" class="btn">Shop Now</a>
+</div>
+
+<!-- قسم الدراجات -->
+<div class="cycle_section">
+    <h1>Our Cycles</h1>
+    <p>High-quality, stylish, and modern cycles just for you.</p>
+    <div class="cycle_items">
+        <div class="cycle_item">
+            <img src="images/img-2.png" alt="Cycle Image">
+            <h2>Modern Cycle</h2>
+            <p>Perfect for daily use and adventurous rides.</p>
+            <a href="details.html" class="btn">Buy Now</a>
+            <p class="price">$200</p>
+        </div>
+        <div class="cycle_item">
+            <img src="images/img-3.png" alt="Cycle Image">
+            <h2>Stylish Cycle</h2>
+            <p>Combines fashion with functionality.</p>
+            <a href="details.html" class="btn">Buy Now</a>
+            <p class="price">$250</p>
+        </div>
+    </div>
+</div>
+
+<!-- الفوتر -->
+<div class="footer_section">
+    <p>Contact us: <a href="mailto:sayyfmahmoudi22@gmail.com">sayyfmahmoudi22@gmail.com</a></p>
+</div>
+
+<div class="copyright_section">
+    <p>&copy; 2025 All rights reserved. Designed by Your Name</p>
+</div>
+
+<script>
+    function toggleMenu() {
+        const menu = document.getElementById('navbarMenu');
+        menu.classList.toggle('visible');
+    }
+</script>
+
+</body>
+</html>

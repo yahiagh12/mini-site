@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+   <head>
+      <meta charset="utf-8">
+      <meta http-equiv="X-UA-Compatible" content="IE=edge">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <title>Moto</title>
+      <meta name="keywords" content="">
+      <meta name="description" content="">
+      <meta name="author" content="">
+      <link href="https://fonts.googleapis.com/css?family=Poppins:400,700|Raleway:400,700,800&display=swap" rel="stylesheet">
+      <style>
+         /* إعدادات الخطوط والألوان */
+         body {
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            padding: 0;
+            color: #333;
+            background-color: #f9f9f9;
+         }
+
+         a {
+            text-decoration: none;
+            color: inherit;
+            transition: color 0.3s ease;
+         }
+
+         a:hover {
+            color: #f7c17b;
+         }
+
+         /* الهيدر */
+         .header_section {
+            background: linear-gradient(-13deg, #ffffff 30%, #274d5a 70%);
+            padding: 15px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+         }
+
+         .header_section .logo img {
+            max-height: 50px;
+         }
+
+         .navbar-nav {
+            list-style: none;
+            display: flex;
+            gap: 20px;
+         }
+
+         .navbar-nav a {
+            font-size: 16px;
+            color: #ffffff;
+            padding: 8px 15px;
+            border-radius: 5px;
+            transition: background 0.3s ease;
+         }
+
+         .navbar-nav a:hover {
+            background: #f7c17b;
+            color: #000;
+         }
+
+         /* البانر */
+         .banner_section {
+            text-align: center;
+            padding: 60px 20px;
+            background: #325662;
+            color: #fff;
+         }
+
+         .banner_section h1 {
+            font-size: 36px;
+            margin-bottom: 20px;
+         }
+
+         .banner_section p {
+            font-size: 18px;
+            margin-bottom: 30px;
+         }
+
+         .banner_section .contact_bt a {
+            background: #f7c17b;
+            color: #000;
+            padding: 12px 30px;
+            border-radius: 5px;
+            font-size: 18px;
+            transition: background 0.3s ease;
+         }
+
+         .banner_section .contact_bt a:hover {
+            background: #fff;
+         }
+
+         /* قسم الموتوسيكلات */
+         .cycle_section {
+            background: #f7f7f7;
+            padding: 50px 20px;
+         }
+
+         .cycle_section h1 {
+            text-align: center;
+            font-size: 32px;
+            margin-bottom: 20px;
+            color: #111;
+         }
+
+         .cycle_section p {
+            text-align: center;
+            font-size: 16px;
+            margin-bottom: 40px;
+            color: #555;
+         }
+
+         .cycle_items {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+         }
+
+         .cycle_item {
+            background: #fff;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            padding: 20px;
+            text-align: center;
+            width: 300px;
+         }
+
+         .cycle_item img {
+            max-width: 100%;
+            border-radius: 10px;
+            margin-bottom: 20px;
+         }
+
+         .cycle_item h2 {
+            font-size: 20px;
+            margin-bottom: 10px;
+         }
+
+         .cycle_item p {
+            font-size: 14px;
+            margin-bottom: 20px;
+         }
+
+         .cycle_item .btn_main a {
+            display: inline-block;
+            background: #325662;
+            color: #fff;
+            padding: 10px 20px;
+            font-size: 16px;
+            border-radius: 5px;
+            transition: background 0.3s ease;
+         }
+
+         .cycle_item .btn_main a:hover {
+            background: #f7c17b;
+         }
+
+         .cycle_item .price_text {
+            font-size: 18px;
+            margin-top: 10px;
+            color: #333;
+         }
+
+         /* الفوتر */
+         .footer_section {
+            background: #355764;
+            color: #fff;
+            text-align: center;
+            padding: 20px;
+         }
+
+         .footer_section a {
+            color: #f7c17b;
+         }
+
+         .footer_section a:hover {
+            color: #fff;
+         }
+
+         .copyright_section {
+            background: #222;
+            color: #ccc;
+            text-align: center;
+            padding: 10px;
+         }
+      </style>
+   </head>
+   <body>
+      <!-- الهيدر -->
+      <div class="header_section">
+         <a href="index.html" class="logo"><img src="images/logo.png" alt="Logo"></a>
+         <ul class="navbar-nav">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="cycle.html">Our Cycle</a></li>
+            <li><a href="moto.html">Our Moto</a></li>
+            <li><a href="news.html">News</a></li>
+            <li><a href="index.html">Contact Us</a></li>
+         </ul>
+      </div>
+      <!-- البانر -->
+      <div class="banner_section">
+         <h1>New Model Moto</h1>
+         <p>Discover our latest and stylish motos.</p>
+         <div class="contact_bt"><a href="contact.html">Shop Now</a></div>
+      </div>
+      <!-- قسم الموتوسيكلات -->
+      <div class="cycle_section">
+         <h1>Our Moto</h1>
+         <p>Explore our range of modern motos.</p>
+         <div class="cycle_items">
+            <div class="cycle_item">
+               <img src="images/m2.png" alt="Moto Image">
+               <h2>Modern Moto</h2>
+               <p>Sleek design and powerful performance.</p>
+               <div class="btn_main"><a href="#">Buy Now</a></div>
+               <p class="price_text">$1400</p>
+            </div>
+         </div>
+      </div>
+      <!-- الفوتر -->
+      <div class="footer_section">
+         <p>Contact us: <a href="mailto:sayyfmahmoudi22@gmail.com">sayyfmahmoudi22@gmail.com</a></p>
+      </div>
+      <div class="copyright_section">
+         <p>&copy; 2025 Designed by Saif & Yahya</p>
+      </div>
+   </body>
+</html>

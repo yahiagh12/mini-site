@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+   <head>
+      <meta charset="utf-8">
+      <meta http-equiv="X-UA-Compatible" content="IE=edge">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <title>News</title>
+      <link rel="stylesheet" href="css/bootstrap.min.css">
+      <link rel="stylesheet" href="css/style.css">
+      <link href="https://fonts.googleapis.com/css?family=Poppins:400,700|Raleway:400,700,800&display=swap" rel="stylesheet">
+      <style>
+         body {
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            padding: 0;
+            color: #333;
+            background-color: #f9f9f9;
+         }
+
+         .header_section {
+            background: linear-gradient(45deg, #274d5a, #ffffff);
+            padding: 15px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+         }
+
+         .header_section .logo img {
+            max-height: 50px;
+         }
+
+         .navbar-nav {
+            list-style: none;
+            display: flex;
+            gap: 15px;
+         }
+
+         .navbar-nav a {
+            text-decoration: none;
+            color: #ffffff;
+            padding: 8px 15px;
+            border-radius: 5px;
+            background: #325662;
+            transition: background 0.3s ease;
+         }
+
+         .navbar-nav a:hover {
+            background: #f7c17b;
+            color: #000;
+         }
+
+         .banner_section {
+            text-align: center;
+            padding: 50px 20px;
+            background: #325662;
+            color: #fff;
+         }
+
+         .banner_section h1 {
+            font-size: 36px;
+            margin-bottom: 20px;
+         }
+
+         .banner_section .contact_bt a {
+            background: #f7c17b;
+            color: #000;
+            padding: 10px 20px;
+            border-radius: 5px;
+            font-size: 16px;
+            transition: background 0.3s ease;
+         }
+
+         .banner_section .contact_bt a:hover {
+            background: #fff;
+         }
+
+         .news_section {
+            padding: 50px 20px;
+            background: #f7f7f7;
+         }
+
+         .news_section h1 {
+            text-align: center;
+            font-size: 32px;
+            margin-bottom: 20px;
+            color: #111;
+         }
+
+         .news_section p {
+            text-align: center;
+            font-size: 16px;
+            margin-bottom: 40px;
+            color: #555;
+         }
+
+         .box_main_1 {
+            background: #fff;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+            margin-bottom: 20px;
+            transition: transform 0.3s ease;
+         }
+
+         .box_main_1:hover {
+            transform: translateY(-10px);
+         }
+
+         .box_main_1 img {
+            width: 100%;
+         }
+
+         .box_main_1 h2 {
+            font-size: 20px;
+            margin: 15px 0 10px;
+         }
+
+         .box_main_1 p {
+            font-size: 14px;
+            color: #555;
+         }
+
+         .footer_section {
+            background: #355764;
+            color: #fff;
+            text-align: center;
+            padding: 20px;
+         }
+
+         .footer_section a {
+            color: #f7c17b;
+            text-decoration: none;
+         }
+
+         .footer_section a:hover {
+            color: #fff;
+         }
+
+         .copyright_section {
+            background: #222;
+            color: #ccc;
+            text-align: center;
+            padding: 10px;
+         }
+      </style>
+   </head>
+   <body>
+      <div class="header_section">
+         <a href="index.html" class="logo"><img src="images/logo.png" alt="Logo"></a>
+         <ul class="navbar-nav">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="cycle.html">Our Cycle</a></li>
+            <li><a href="moto.html">Our Moto</a></li>
+            <li><a href="news.html">News</a></li>
+            <li><a href="index.html">Contact Us</a></li>
+         </ul>
+      </div>
+      <div class="banner_section">
+         <h1>Latest News</h1>
+         <p>Stay updated with our latest events and news.</p>
+         <div class="contact_bt"><a href="contact.html">Learn More</a></div>
+      </div>
+      <div class="news_section">
+         <h1>News</h1>
+         <p>Check out the latest updates from our store and products.</p>
+         <div class="row">
+            <div class="col-sm-4">
+               <div class="box_main_1">
+                  <img src="images/img-6.png" alt="News Image">
+                  <h2>Speed Cycle</h2>
+                  <p>Perfect for adventurous rides and daily commuting.</p>
+               </div>
+            </div>
+            <div class="col-sm-4">
+               <div class="box_main_1">
+                  <img src="images/img-7.png" alt="News Image">
+                  <h2>Stylish Cycle</h2>
+                  <p>Combines style and performance for everyday use.</p>
+               </div>
+            </div>
+            <div class="col-sm-4">
+               <div class="box_main_1">
+                  <img src="images/img-8.png" alt="News Image">
+                  <h2>Jump Cycle</h2>
+                  <p>Designed for speed and adventure enthusiasts.</p>
+               </div>
+            </div>
+         </div>
+      </div>
+      <div class="footer_section">
+         <p>Contact us: <a href="mailto:sayyfmahmoud22@gmail.com">sayyfmahmoud22@gmail.com</a></p>
+      </div>
+      <div class="copyright_section">
+         <p>&copy; 2025 Saifeddine & Yahya. All Rights Reserved.</p>
+      </div>
+   </body>
+</html>
